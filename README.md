@@ -2,17 +2,8 @@
 
 Situs belajar berbahasa Indonesia untuk 16 pertemuan RPS, dengan materi tambahan turunan multivariabel. Ada 68 soal asli dengan pembahasan dan 13 kalkulator interaktif serta 129 visualisasi rumus yang bisa diubah langsung di modul. Topik, soal, sumber, model, dan tampilan berada di berkas terpisah di `assets/`.
 
-## Buka di komputer
-
+## Buka situs
 Buka https://azkamaulanaaa.github.io/matematika-ekonomi-bisnis-interaktif/
-
-## Terbitkan ke GitHub Pages
-
-1. Masukkan seluruh isi folder proyek ke root repo GitHub yang baru. Pastikan `index.html` berada di root dan sertakan `.nojekyll`.
-2. Di pengaturan repo, buka **Settings → Pages**. Di bagian **Build and deployment**, pilih **Deploy from a branch**, cabang `main`, dan folder `/ (root)`.
-3. Pilih **Save**. Gunakan tautan yang ditampilkan di halaman pengaturan Pages setelah deploy selesai.
-
-Tautan bab memakai fragmen, misalnya `#optimasi/latihan` dan `#kalkulator/surplus`. Progres dan modul terakhir disimpan lokal pada browser yang sama. Dokumentasi penerbitan tersedia di [GitHub Docs](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site).
 
 ## Memperbarui materi
 
@@ -31,5 +22,3 @@ Persamaan dan simbol dikodekan dalam **Office Math Markup Language (OMML)**. Unt
 Pilihan **Bahasa bayi** memberi penjelasan sehari-hari di semua modul, petunjuk khusus pada setiap soal, dan bahasa yang lebih sederhana di kalkulator. Pilihan bahasa dan tema disimpan di browser. Setelan perangkat dipakai sebagai tema awal dan preferensi pengurangan gerak dihormati.
 
 Font STIX Two Math dimuat lokal dengan lisensi yang disertakan di `assets/STIX-OFL.txt`. Pemetaan format matematika mengacu pada [dokumentasi Microsoft 365](https://learn.microsoft.com/en-us/office/math/mathml).
-
-Teks antarmuka menggunakan susunan font Helvetica, Arial, Verdana yang dipakai pada [Paul’s Online Math Notes](https://tutorial.math.lamar.edu/Classes/DE/DE.aspx).
