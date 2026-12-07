@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f8fc">
+  <meta name="description" content="Pelajari Matematika Ekonomi dan Bisnis FEB60004 dalam 16 modul, dengan grafik interaktif dan soal bertingkat beserta pembahasan.">
+  <title>Matematika Ekonomi & Bisnis</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <script>
+    (() => {
+      const root = document.documentElement;
+      let theme;
+      let language;
+      try {
+        theme = JSON.parse(localStorage.getItem('feb60004-tema-v1'));
+        language = JSON.parse(localStorage.getItem('feb60004-bahasa-v1'));
+      } catch {}
+      root.dataset.theme = ['dark','light'].includes(theme) ? theme : (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      root.dataset.language = language === 'simple' ? 'simple' : 'standard';
+    })();
+  </script>
+  <link rel="stylesheet" href="assets/style.css">
+  <script defer src="assets/sources.js"></script>
+  <script defer src="assets/notation.js"></script>
+  <script defer src="assets/glossary.js"></script>
+  <script defer src="assets/learning.js"></script>
+  <script defer src="assets/word-export.js"></script>
+  <script defer src="assets/topics.js"></script>
+  <script defer src="assets/exercises.js"></script>
+  <script defer src="assets/models.js"></script>
+  <script defer src="assets/formula-labs.js"></script>
+  <script defer src="assets/app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#konten">Lewati ke konten</a>
+  <div class="shell">
+    <aside class="sidebar" id="sidebar" aria-label="Navigasi mata kuliah">
+      <a class="brand" href="#beranda">
+        <img src="assets/favicon.svg" width="40" height="40" alt="">
+        <span><strong>Matematika Ekonomi</strong><small>FEB60004</small></span>
+      </a>
+      <button class="icon-button side-close" id="sidebar-close" type="button" aria-label="Tutup menu navigasi"></button>
+      <nav id="site-nav" aria-label="Menu utama"></nav>
+      <div class="side-progress"><div><label for="progress">Progres belajar</label><strong id="progress-label">0/16</strong></div><progress id="progress" max="16" value="0"></progress></div>
+    </aside>
+    <button type="button" class="scrim" id="scrim" aria-label="Tutup menu" hidden></button>
+    <div class="workspace">
+      <header class="topbar">
+        <div class="breadcrumb"><button id="menu-toggle" class="icon-button menu-toggle" type="button" aria-label="Buka menu" aria-expanded="false" aria-controls="sidebar"></button><a href="#beranda">Ruang belajar</a><span id="crumb"></span></div>
+        <div class="reading-controls">
+          <label for="language-select" class="visually-hidden">Gaya penjelasan</label>
+          <select id="language-select"><option value="standard">Bahasa standar</option><option value="simple">Bahasa bayi</option></select>
+          <button type="button" class="theme-switch" id="theme-switch" aria-label="Tema gelap"></button>
+          <a href="#referensi" class="header-link" id="header-reference">Referensi</a>
+        </div>
+      </header>
+      <main id="konten" tabindex="-1"><div id="view"></div></main>
+      <footer class="footer"><span>Matematika Ekonomi dan Bisnis · FEB60004</span><a href="#referensi">Rujukan mata kuliah</a></footer>
+    </div>
+  </div>
+  <noscript><p class="noscript">Aktifkan JavaScript untuk membuka modul dan menjalankan simulasi.</p></noscript>
+</body>
+</html>
