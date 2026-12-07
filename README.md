@@ -4,7 +4,7 @@ Situs belajar berbahasa Indonesia untuk 16 pertemuan RPS, dengan materi tambahan
 
 ## Buka di komputer
 
-Buka `index.html` di browser. Untuk perilaku yang paling mirip dengan GitHub Pages, jalankan `python -m http.server 8000` dari folder proyek lalu buka `http://localhost:8000`. Situs tidak memerlukan paket tambahan atau proses build. Font, materi, dan simulasi disertakan di dalam proyek. Tautan rujukan eksternal memerlukan jaringan.
+Buka https://azkamaulanaaa.github.io/matematika-ekonomi-bisnis-interaktif/
 
 ## Terbitkan ke GitHub Pages
 
